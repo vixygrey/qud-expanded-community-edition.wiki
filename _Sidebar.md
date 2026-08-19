@@ -15,6 +15,7 @@
 
 **Gear**
 
+- [Weapons](Weapons)
 - [Effect ammunition](Effect-ammunition)
 
 **Your run**
