@@ -13,6 +13,10 @@
 - [How the chip system works](How-the-chip-system-works)
 - [Building with chips](Building-with-chips)
 
+**Your run**
+
+- [The options](The-options)
+
 ---
 
 **Every figure lives here**
