@@ -41,6 +41,8 @@ figure:
 
 - **[The options](The-options)** — which of the eleven to set, which to set *before* you roll, and
   the one you cannot take back
+- **[Common questions](Common-questions)** — saves, compatibility, options that seem not to work,
+  and why that villager has a chip slot
 
 New to the mod? Read **What this mod changes** first. If you are rolling a Psionic Adept, go on to
 **Choosing an affinity** — it is the decision the rest of a run is built on top of, and the only one
@@ -48,8 +50,8 @@ you cannot revisit later.
 
 ### Not here yet
 
-The wiki is young. The skill retunes still get only a section in **What this mod changes** rather
-than a page of their own. Until they do, all of them are documented in the
+Every system in the mod now has a page. The skill retunes are the one thing still covered only as a
+section of **What this mod changes** rather than in their own right. Until they do, all of them are documented in the
 [feature reference](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md),
 in more detail than these pages will ever go into.
 
