@@ -32,6 +32,8 @@ figure:
 
 - **[Weapons](Weapons)** — the families that were finished, the ones that are new, and the Agility
   change that opens three Strength trees to a fast character
+- **[Armour](Armour)** — the arm slot nobody armoured, greatshields at the top of the scale, and
+  whether you would rather not be hit or not be hurt
 - **[Effect ammunition](Effect-ammunition)** — the arrows, shells and the slug: what each is for,
   and the rule that makes all of them worth carrying
 
@@ -46,8 +48,8 @@ you cannot revisit later.
 
 ### Not here yet
 
-The wiki is young. Armour and the skill retunes each get a section in **What this mod changes**,
-but neither has a page of its own yet. Until they do, all of them are documented in the
+The wiki is young. The skill retunes still get only a section in **What this mod changes** rather
+than a page of their own. Until they do, all of them are documented in the
 [feature reference](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md),
 in more detail than these pages will ever go into.
 
