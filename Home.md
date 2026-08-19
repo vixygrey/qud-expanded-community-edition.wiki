@@ -28,6 +28,11 @@ figure:
 - **[Building with chips](Building-with-chips)** — what to actually put in your slots, which
   chipsets earn their place, and how the answer changes with how many slots you have
 
+**Gear**
+
+- **[Effect ammunition](Effect-ammunition)** — the arrows, shells and the slug: what each is for,
+  and the rule that makes all of them worth carrying
+
 **Your run**
 
 - **[The options](The-options)** — which of the eleven to set, which to set *before* you roll, and
@@ -39,8 +44,8 @@ you cannot revisit later.
 
 ### Not here yet
 
-The wiki is young. Weapons and armour, the effect arrows and shells, and the skill retunes each get
-a section in **What this mod changes**, but none of them has a page of its own yet. Until they do, all of them are documented in the
+The wiki is young. Weapons and armour and the skill retunes each get a section in **What this mod
+changes**, but neither has a page of its own yet. Until they do, all of them are documented in the
 [feature reference](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md),
 in more detail than these pages will ever go into.
 

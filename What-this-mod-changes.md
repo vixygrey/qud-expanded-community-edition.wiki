@@ -97,9 +97,10 @@ Adept, that removes a long early journey from the start of every run.
 ## Ammunition that does something
 
 Mura wrote a file of effect arrows and shells years ago and had to disable all of it when a Qud
-change broke it. Most of it is back: arrows that freeze, burn, blind, gas or mire what they hit, and
-shotgun shells that do the same across a spread. Some of the originals were cut rather than revived,
-because the mechanism genuinely does not survive being fired.
+change broke it. Most of it is back: arrows that freeze, burn, blind, gas or mire what they hit,
+shotgun shells that do the same across a spread, and a slug that rusts what the target is carrying.
+Some of the originals were cut rather than revived, because the mechanism genuinely does not survive
+being fired. [Effect ammunition](Effect-ammunition) covers what to load and when.
 
 The shells are craftable and the arrows are not, which is not an oversight — Tinkering is Qud's
 artifact skill, and a cartridge is recovered technology in a way a fletched stick is not. Vanilla
