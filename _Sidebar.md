@@ -1,5 +1,9 @@
 ### [Home](Home)
 
+**Start here**
+
+- [What this mod changes](What-this-mod-changes)
+
 **The Psionic Adept**
 
 - [Choosing an affinity](Choosing-an-affinity)
