@@ -1,0 +1,18 @@
+### [Home](Home)
+
+**The Psionic Adept**
+
+- [Choosing an affinity](Choosing-an-affinity)
+
+**Chips**
+
+- [How the chip system works](How-the-chip-system-works)
+- [Building with chips](Building-with-chips)
+
+---
+
+**Every figure lives here**
+
+- [Feature reference](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md)
+- [Changelog](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/CHANGELOG.md)
+- [Report a problem](https://github.com/vixygrey/qud-expanded-community-edition/issues)
