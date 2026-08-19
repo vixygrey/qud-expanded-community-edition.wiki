@@ -34,8 +34,8 @@ figure:
   change that opens three Strength trees to a fast character
 - **[Armour](Armour)** — the arm slot nobody armoured, greatshields at the top of the scale, and
   whether you would rather not be hit or not be hurt
-- **[Effect ammunition](Effect-ammunition)** — the arrows, shells and the slug: what each is for,
-  and the rule that makes all of them worth carrying
+- **[Effect ammunition](Effect-ammunition)** — the arrows and shells: what each is for, and the
+  rule that makes all of them worth carrying
 
 **Your run**
 
@@ -51,9 +51,9 @@ you cannot revisit later.
 ### Not here yet
 
 Every system in the mod now has a page. The skill retunes are the one thing still covered only as a
-section of **What this mod changes** rather than in their own right. Until they do, all of them are documented in the
-[feature reference](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md),
-in more detail than these pages will ever go into.
+section of **What this mod changes** rather than in their own right — and until that changes, the
+[feature reference](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md)
+documents them in more detail than a wiki page would.
 
 If you want to write one, please do. I would rather have your page than a gap.
 
