@@ -104,7 +104,7 @@ being fired. [Effect ammunition](Effect-ammunition) covers what to load and when
 
 The shells are craftable and the arrows are not, which is not an oversight — Tinkering is Qud's
 artifact skill, and a cartridge is recovered technology in a way a fletched stick is not. Vanilla
-draws the same line. [FEATURES §6.7](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#67-ammo--arrows-and-shells-live-bullets-still-disabled).
+draws the same line. [FEATURES §6.7](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#67-ammo--arrows-shells-and-one-slug-live-bullets-cut).
 
 ## You can turn nearly all of it off
 
