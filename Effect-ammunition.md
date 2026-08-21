@@ -1,8 +1,8 @@
 # Effect ammunition
 
-This mod ships ammunition that does something beyond damage: arrows for bows and shells for
-shotguns. This page is a field guide — what each round is for and when to reach for it. The design
-reasoning behind every one of them, and every figure, is in
+This mod ships ammunition that does something beyond damage: arrows for bows, shells for shotguns,
+and one slug for firearms. This page is a field guide — what each round is for and when to reach for
+it. The design reasoning behind every one of them, and every figure, is in
 [FEATURES §6.7](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#67-ammo--arrows-and-shells-live-bullets-still-disabled),
 which is unusually worth reading if you like knowing why things are the way they are.
 
@@ -65,11 +65,38 @@ target attacking you if it is already adjacent; it buys a window, not safety. An
 usable legs — insects, oozes, and rather more creatures than you would guess — simply stays
 standing.
 
+## The scour slug
+
+One round, for firearms that take slugs, and it is different in kind from everything above: **it
+does not attack the target, it attacks their equipment.** A hit has about a **one in twenty** chance
+of rusting one random thing the target is carrying.
+
+That rate is the point rather than a disappointment. It costs roughly two dozen slugs to rust one
+item whatever you fire them from — but a musket spends two dozen turns doing it and a chaingun about
+four, so the round rewards volume of fire in a way nothing else here does.
+
+Rusted gear is slow and nearly worthless, and a rusted artifact **stops working entirely** — so this
+is the answer to something whose weapon you would rather it did not have. It also **does not need to
+penetrate**: the rust is rolled even on a shot that bounces off armour, which makes it a genuine
+option against targets you cannot hurt at all.
+
+Three things will waste it:
+
+- A target carrying **nothing**. A great many creatures carry nothing whatsoever.
+- A target carrying **nothing metal**. Rust only takes to metal, and most items are not.
+- Anything **you intended to loot.** Rust guts an item's value, so rusting the gear you were about
+  to take off the body is a way of robbing yourself. Rust is repairable, at a premium — but you are
+  the one who will pay it.
+
+It exists partly to fill a gap in the game itself: the rifle tree is the only one with
+status-inflicting shots, and pistols and heavy weapons have none. Ammunition is the only way to give
+those two anything.
+
 ## Where they come from
 
-**The shells can be built.** They are cartridges, and Tinkering is Qud's artifact skill — a
-cartridge serving a firearm is recovered technology in a way a fletched stick is not. Some of them
-sit behind the second tier of Tinkering rather than the first.
+**The shells and the slug can be built.** They are cartridges, and Tinkering is Qud's artifact skill
+— a cartridge serving a firearm is recovered technology in a way a fletched stick is not. Some of
+them sit behind the second tier of Tinkering rather than the first.
 
 **No arrow can be built**, and that is vanilla's own rule rather than an omission here. Qud gives no
 arrow a recipe, and none to daggers, long swords, battle axes or bows either. Tinkering builds

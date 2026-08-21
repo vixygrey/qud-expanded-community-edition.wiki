@@ -34,8 +34,8 @@ figure:
   change that opens three Strength trees to a fast character
 - **[Armour](Armour)** — the arm slot nobody armoured, greatshields at the top of the scale, and
   whether you would rather not be hit or not be hurt
-- **[Effect ammunition](Effect-ammunition)** — the arrows and shells: what each is for, and the
-  rule that makes all of them worth carrying
+- **[Effect ammunition](Effect-ammunition)** — the arrows, shells and the slug: what each is for,
+  and the rule that makes all of them worth carrying
 
 **Your run**
 
