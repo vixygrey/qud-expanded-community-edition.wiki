@@ -1,6 +1,6 @@
 # The options
 
-Eleven options live in Qud's own options menu, under **Mods**. Each one explains itself at length in
+Twelve options live in Qud's own options menu, under **Mods**. Each one explains itself at length in
 the menu — that help text is the authoritative description of what a single option does, and every
 default and scope is tabulated in
 [FEATURES §13.1](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#131-what-each-option-does).
@@ -16,10 +16,17 @@ Every option ships set to what this mod has always done. That is deliberate rath
 installing it and touching nothing gives you the mod as it was, and each switch is a way to take
 something *out*.
 
-**One option breaks that rule on purpose: the starting reputation bonus is off.** It hands a
-Mutated Human standing with Joppa and attaches nothing to it — no content, no cost, no decision. A
-change like that should be something you ask for rather than something you have to notice and opt
-out of, so it waits to be switched on.
+**Two options break that rule on purpose, and both default off.**
+
+*Starting reputation bonus* hands a Mutated Human standing with Joppa and attaches nothing to it — no
+content, no cost, no decision. A change like that should be something you ask for rather than
+something you have to notice and opt out of.
+
+*Graded burden* is off for a different reason: it is a genuinely new opinion rather than something
+this mod has always done. Vanilla has one carrying-weight threshold — under it nothing happens, over
+it you cannot move — so the best play is to sit just below the line forever and never think about it.
+Graded burden puts three bands underneath that cliff, costing DV and then Quickness as you fill up,
+so weight is a gradient you feel coming. Switch it on if you want encumbrance to be a decision.
 
 ## Decide these before you roll
 
@@ -33,7 +40,7 @@ exists — no warning, no error, it simply has no effect. Set these first:
 - Mutated Human mutation points
 - extra starting skills
 - starting reputation bonus
-- your own Chip Interface slots
+- True Kin Chip Interface slots
 - Chip Interface slots on other humanoids
 - home base building in Joppa
 
@@ -76,11 +83,11 @@ intended pairing, and it is the default.
 | What you want | What to change |
 |---|---|
 | The mod as it has always been | Nothing |
-| The weapons, armour and genotypes, without the chip economy | Turn off *psionic chips in loot*. Chips cannot be tinkered, so this closes the supply completely. Turn off *your own Chip Interface slots* too if you would rather not carry the slot at all |
-| Vanilla's character power, with the mod's content | Turn off *extra skill points*, *extra starting skills*, *retuned skill point costs* and *eased skill requirements*, and set the mutation point and hit point options to vanilla's values |
+| The weapons, armour and genotypes, without the chip economy | Turn off *psionic chips in loot*. Chips cannot be tinkered, so this closes the supply completely. On a True Kin, *True Kin Chip Interface slots* removes the slots as well |
+| Vanilla's character power, with the mod's content | Turn off *extra skill points*, *extra starting skills*, *retuned skill point costs* and *eased skill requirements*, and set the mutation point and hit point options to vanilla's values. Note that *eased skill requirements* covers the Axe, Cudgel, Long Blade and Multiweapon powers only — Tinkering's requirements are vanilla's either way |
 | Joppa untouched | Turn off *home base building in Joppa* — before you start, and knowing you cannot undo it |
 | The mod exactly as version 2.2 shipped | Set the Mutated Human hit points option to the middle choice, which is what 2.2 actually shipped rather than what it documented |
-| No chip slots on anyone but you | Turn off *Chip Interface slots on other humanoids*. Nothing in this mod ever fills them, so this is about what a future version or another mod could do rather than about anything happening now |
+| No chip slots on anyone but you | Turn off *Chip Interface slots on other humanoids*. No creature is ever generated carrying a chip, so this is about what a future version or another mod could do rather than about anything happening now |
 
 ## Why the Psionic Adept is in none of this
 

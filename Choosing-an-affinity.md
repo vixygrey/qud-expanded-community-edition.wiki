@@ -26,16 +26,23 @@ Adept can wear temporal chips, a Blood Adept can wear ice chips, and nothing any
 The eighteen split into two groups of nine, and the group matters more than the element.
 
 **The Lore Seekers of the Grand Library** are the casters. They trade physical stats away to buy
-mental ones, and every one of them comes with an extra cybernetics license point that no Guardian
-gets. They are fragile in melee and start with a psionic gun rather than a real weapon.
+mental ones. They are fragile in melee and start with a psionic gun rather than a real weapon.
+
+They used to come with an extra cybernetics licence point as well. That is gone: vanilla's genotype
+is the only source of licence points in the whole game, and a caste handing out a second one made the
+Adept better at cybernetics than the genotype cybernetics belong to.
 
 **The Immovable Wall of the Yttria** are the martial Guardians. They spend mental stats to buy
 physical ones, open in a full set of iron armour, and get a properly built weapon tree rather than a
 single loose power. They are durable, straightforward, and much more forgiving of a mistake.
 
-Then pick the element, which sets your resistances, your starting chip and your starting gun. The
-Lore Seekers take their elemental resistance in a bigger helping than the Guardians do, and pay for
-it with a correspondingly bigger weakness to the opposing element.
+Then pick the element, which sets your resistances, your starting chip and your starting gun.
+
+**Both halves take the same helping**: `+20` to your element and `−10` to its opposite, or `+10/+10`
+against `−5/−5` for Light, which splits its resistance across two. The Lore Seekers used to take a
+larger share and pay a larger weakness for it; that scale is gone, because stacked with cybernetic
+insulations it could reach total immunity to an element rather than merely strong resistance. `+20`
+is what the Guardian half always used, and now it is what both use.
 
 ## The three stats that decide the rest
 

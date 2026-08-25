@@ -14,36 +14,56 @@ now run the whole ladder — bronze, iron, steel, carbide, folded carbide, fulle
 flawless crysteel, zetachrome — so a weapon you liked early does not quietly stop being an option.
 Vinereapers, maces, war hammers and the two-handed long swords are all in this group.
 
-**Families Qud never had at all were added**: greataxes, halberds, katanas, rapiers, wristblades and
-greathammers. I checked each of those against the game's own blueprints and vanilla has none of
-them.
+**The vinereaper is the exception worth knowing.** Vanilla stops it at iron and steel, and above
+those it is **tinkerable rather than lootable** — a carbide vinereaper is something you build, not
+something you find. The vibro vinereaper is still found, because it is a powered device that happens
+to be shaped like one.
+
+**Families Qud never had at all were added**: greataxes, halberds, katanas, rapiers, wristblades,
+greathammers — and three two-handed finesse lines, **glaives** for Axe, **spears** for Short Blades
+and **quarterstaves** for Cudgel. I checked each against the game's own blueprints and vanilla has
+none of them.
+
+The three finesse lines exist for one reason: before them, an Agility character in those trees had
+nothing two-handed to swing. Short Blades is the finesse tree and had no two-handed weapon at all.
 
 In both cases the stats are **derived rather than invented**. Tier decides the material, and the
 material decides the numbers, on a curve that runs the length of the game. So a new steel halberd is
 not somebody's opinion about how good a halberd should be — it is what the tier says, which is the
 whole reason the original mod's conventions were worth keeping.
 
-## The Agility change, which is the real story
+## Finesse, which is the real story
 
-Several of these families **scale off Agility while keeping their own tree's skill**. That sounds
-like a footnote and is not.
+Vanilla rolls **penetration** against Strength for every melee weapon in the game, and the damage die
+is rolled once per penetration — so Strength does not merely add damage, it multiplies it. An Agility
+build pays for accuracy and dodge and gets no damage scaling at all. That is why "an Agility axe
+character" was never really a build.
 
-| Tree | Agility weapons |
+**Finesse** is the fix. It is a skill power, 250 skill points at Agility 19, and every melee tree
+sells its own copy. Buy it, and weapons in that tree carrying the `Finesse` tag roll penetration
+against your **Agility** modifier whenever Agility is the higher of the two.
+
+| Tree | Weapons carrying the tag |
 |---|---|
-| **Axe** | vinereapers, halberds |
-| **Long Blades** | katanas, rapiers |
-| **Cudgel** | war hammers, greathammers |
+| **Short Blade** | daggers, knives, wristblades, spears |
+| **Long Blade** | rapiers, katanas |
+| **Axe** | vinereapers, glaives |
+| **Cudgel** | maces, quarterstaves |
 
-All three of those are Strength trees in vanilla. An Agility character could buy into them, but
-every weapon they would actually swing scaled off a stat they had not raised, so in practice the
-trees were closed. **Now they are not.** Cleave, Dismember, Hook and Drag, Bludgeon, Conk, Backswing
-— an Agility build can reach all of it and hit with the weapon too.
+**It is not every weapon in a tree**, and the omissions are deliberate. The halberd and the war
+hammer do not carry it: those are the two weapons whose Agility scaling was hardest to justify by
+genre, and the case for finesse was always about the *tree* rather than about them. Vanilla calls the
+vinereaper a crescent for scything watervine — that is a sickle, and a sickle is a finesse weapon in
+the tabletop rules this mod reasons against. The mace family gives Cudgel the same. Each tree turned
+out to have a legitimate finesse weapon; it just was not the one the mod first picked.
 
-If you have ever wanted to play a fast character with an axe, this is the change that lets you, and
-it is worth knowing before you spend your chargen points rather than after.
+**The price is the point.** Agility already buys melee accuracy and DV, so handing it penetration for
+free would make every other melee stat pointless. 250 points and Agility 19, once per tree, is the
+trade.
 
-(Wristblades scale off Agility as well, but they sit in Short Blades, which is an Agility tree
-already. Nothing unusual is happening there.)
+Worth knowing before you spend chargen points rather than after: the Axe and Cudgel powers now accept
+**Strength *or* Agility**, so a fast character can reach Cleave, Dismember, Bludgeon and Slam — and
+with Finesse in those trees, actually hurt something with them.
 
 ## One hand or two
 
@@ -60,15 +80,15 @@ the same slot.
 
 ## Vibro weapons are a separate proposition
 
-Eight of them — battle axe, greataxe, vinereaper, halberd, greatsword, rapier, katana and
-wristblade. They all sit at the same tier, cost the same, and run on an energy cell, spending charge
+Eleven of them — battle axe, greataxe, vinereaper, halberd, glaive, greatsword, rapier, katana,
+spear, quarterstaff and wristblade. They all sit at the same tier, cost the same, and run on an energy cell, spending charge
 with every swing. Their penetration is not a fixed number: it is set to whatever the target's armour
 happens to be.
 
 **None of them appears in a single drop table.** I checked every population table in the mod and
 there is not one entry. You will never find one, never buy one, and never take one off a corpse.
 
-They are **tinker-only**, and all eight are buildable. So a vibro weapon is a plan rather than a
+They are **tinker-only**, and all eleven are buildable. So a vibro weapon is a plan rather than a
 find: if you want one, that is a Tinkering investment you make deliberately, and no amount of
 looting will substitute.
 

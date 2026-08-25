@@ -39,7 +39,7 @@ figure:
 
 **Your run**
 
-- **[The options](The-options)** — which of the eleven to set, which to set *before* you roll, and
+- **[The options](The-options)** — which of the twelve to set, which to set *before* you roll, and
   the one you cannot take back
 - **[Common questions](Common-questions)** — saves, compatibility, options that seem not to work,
   and why that villager has a chip slot

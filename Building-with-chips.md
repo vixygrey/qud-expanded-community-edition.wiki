@@ -89,7 +89,8 @@ single chip.
 The trade is breadth against depth, and slot count decides it.
 
 **One slot** — take a chipset, nearly always. One mutation is not a build, and three shallow ones
-cover far more situations than one deep one. This is most humanoids' situation, including a mutant.
+cover far more situations than one deep one. No playable genotype is in this position; it is where
+every humanoid NPC sits, and where a True Kin lands after filling the other slot.
 
 **Two slots** — one chipset for coverage and one strong single for the thing you actually want to be
 good at. This is the True Kin shape, and it is the most flexible of the three.

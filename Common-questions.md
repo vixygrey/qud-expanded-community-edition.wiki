@@ -57,16 +57,30 @@ building is map data and the save no longer has it. A new character gets it agai
 ### Can I keep the gear and skip the psionic stuff?
 
 Yes, entirely. Turn off *psionic chips in loot* and no chip will appear anywhere — none can be
-tinkered, so that closes the supply completely rather than leaving a back door. Turn off *your own
-Chip Interface slots* too if you would rather not carry the slot at all.
+tinkered, so that closes the supply completely rather than leaving a back door. If you play a True
+Kin and would rather not carry the slots at all, *True Kin Chip Interface slots* removes those too.
 
 ## Chips
 
 ### I am not a Psionic Adept. Can I still use chips?
 
-**Yes.** Every humanoid has at least one Chip Interface slot, so a Mutated Human can wear one and a
-True Kin two. The Adept simply has the most. The system is open to everybody; only the number of
-slots differs.
+**A True Kin can, with two slots. A Mutated Human cannot** — it has none.
+
+That reads harsher than it is. Chips exist to give mutations to genotypes that *cannot mutate*, and a
+Mutated Human can already pick these very mutations at character creation. It used to get one slot,
+but only as a side-effect: the slot is merged into the base humanoid anatomy, which the mutant
+happens to share with every humanoid in the game. Nobody chose it, and it made the mutant the
+strongest chip user in the game — a chip's level stacks on top of a mutation's own, so one slot on a
+genotype that already mutates beat four on the genotype the chips were built for.
+
+So the slot is removed at character creation now. **A character already in a save keeps theirs**, and
+anything in it.
+
+| genotype | Chip Interface slots |
+|---|---|
+| Mutated Human | none |
+| True Kin | 2 |
+| Psionic Adept | 4 |
 
 ### Why can I not tinker a chip?
 
@@ -77,9 +91,11 @@ Drop-only is what lets that switch mean what it says.
 ### Why does that villager have a Chip Interface?
 
 Because the slot is merged into the base humanoid anatomy, which reaches every humanoid in the game
-at once. **Nothing in this mod ever puts a chip in one**, so today it is a door with nothing behind
-it. If you would rather it were not there — so that a later version or another mod could not start
-filling them — there is a separate option for exactly that.
+at once — and it is the same merge a Mutated Human used to inherit by accident.
+
+**Nothing in this mod ever puts a chip in one.** No creature is generated carrying a chip: chips
+reach the world only through the artifact tables that fill containers. If you would rather the slots
+were not there at all, *Chip Interface slots on other humanoids* removes them.
 
 ### My chip's mutation feels weaker than a mutant's
 

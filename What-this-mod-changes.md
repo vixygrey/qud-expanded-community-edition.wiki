@@ -25,22 +25,22 @@ Whatever genotype you pick, from the moment you start:
 - **Three skills free** — Staunch Wounds, Cooking and Gathering, and Meal Preparation. The last one
   needs the first to function, which is why both are granted rather than just the useful-sounding
   one.
-- **A Chip Interface slot.** The slot is merged into the base humanoid anatomy, so a Mutated Human
-  has one too. The whole psionic chip system is open to you — you are not locked out of it for not
-  being an Adept, you simply have fewer slots to spend. [How the chip system
-  works](How-the-chip-system-works) covers the rest.
 - **Every weapon and armour family, at every tier**, in the drop tables from the start.
-- **Six retuned skill trees**, and prices across the top of the economy pulled down.
+- **Seven retuned skill trees**, and prices across the top of the economy pulled down.
+- **Finesse**, sold by all four melee trees, which is what lets an Agility character get damage out
+  of a blade rather than only accuracy.
 - **A building in Joppa** with a becoming nook in it.
 
 ## What your own genotype gets
 
 **Mutated Human** — more mutation points than vanilla gives, more skill points every level, a wider
 hit-point roll, a standing reputation bonus with Joppa, and Menacing Stare on top of the shared
-three. Figures in [FEATURES §1.2](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#12-mutated-human).
+three. **No Chip Interface slot**: chips exist for genotypes that cannot mutate, and this one can
+pick the same mutations at chargen. Figures in [FEATURES §1.2](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#12-mutated-human).
 
 **True Kin** — more skill points per level, a steadier hit-point roll than vanilla, twice the
-cybernetics licence points, and **two** Chip Interface slots rather than one. That last pairing is
+cybernetics licence points, and **two** Chip Interface slots, which no other playable genotype but
+the Adept has at all. That last pairing is
 the interesting one: more licence points and more chip slots make the True Kin the genotype this
 mod changes most without changing what it is. [FEATURES §1.3](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#13-true-kin).
 
@@ -53,12 +53,14 @@ Vanilla leaves a lot of its own weapon families unfinished — a line will exist
 and then simply stop, or exist one-handed and never two. **This mod finishes them**, across every
 tier from bronze to zetachrome, with the stats falling out of the tier rather than being invented
 for each one. It also adds classes vanilla never had: katanas, rapiers, halberds, greataxes,
-greatswords, war hammers, greathammers and wristblades.
+greatswords, war hammers, greathammers and wristblades — and three two-handed finesse lines,
+**glaives**, **spears** and **quarterstaves**, one for each melee tree that had none.
 
-The theme worth knowing about is **Agility**. Vinereapers, halberds, rapiers, katanas and war
-hammers all scale off Agility while keeping their tree's own skill — so Axe and Cudgel builds
-become available to a character who could never have run them in vanilla. That is the single change
-here most likely to alter what you build.
+The theme worth knowing about is **Agility**, and it now has a name: **Finesse**. Buy it in a melee
+tree for 250 skill points at Agility 19, and the weapons in that tree carrying the `Finesse` tag roll
+penetration against Agility instead of Strength — which is what turns Agility from a stat that helps
+you hit into one that helps you hurt. All four melee trees sell it. [Weapons](Weapons) has the list
+of which weapons carry the tag, and it is not every weapon in a tree.
 
 Armour fills empty space rather than extending it. **Vambraces** are a full tier line for the arm
 slot, which vanilla only ever puts bucklers in. **Greatshields** trade dodge for the highest armour
@@ -71,11 +73,17 @@ Details in [FEATURES §6.2](https://github.com/vixygrey/qud-expanded-community-e
 
 ## Skills
 
-Six trees are retuned, and nothing is removed. The change that matters most: **Axe and Cudgel
+Seven trees are retuned, and nothing is removed. The change that matters most: **Axe and Cudgel
 powers now accept Strength *or* Agility** for their attribute requirements, which is what opens
-those trees to the Agility weapons above. Long Blades and Multiweapon Fighting get their
-requirements eased. Tinkering's ladder is cheaper to climb, and Disassemble comes free with the
-tree.
+those trees to the Finesse weapons above — and with Finesse now sold in both, that relaxation
+finally rewards the character who takes it. Long Blades and Multiweapon Fighting get their
+requirements eased.
+
+**Tinkering is vanilla's**, deliberately. An earlier version of this mod lowered the Tinker I/II/III
+attribute gates and made Disassemble free; nothing anywhere recorded why, and an undocumented cut is
+a defect rather than a feature, so those are vanilla's numbers again. *Reverse Engineer* costing 200
+instead of 100 is the one Tinkering change that stayed, and it is the other half of the Cooking
+offset below.
 
 The one cost is deliberate: Butchery and Spicer cost more than vanilla charges, offsetting the free
 Cooking and Gathering everybody now starts with. [FEATURES §4](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#4-skills-skillsxml).
@@ -108,7 +116,7 @@ draws the same line. [FEATURES §6.7](https://github.com/vixygrey/qud-expanded-c
 
 ## You can turn nearly all of it off
 
-Eleven options sit in Qud's own options menu under **Mods**. If you want the weapons and armour but
+Twelve options sit in Qud's own options menu under **Mods**. If you want the weapons and armour but
 not the chip economy, or vanilla's skill requirements back, or Joppa left alone, you can have that.
 
 **When a change takes effect is the part people get caught by**, and it comes in three kinds. Some
@@ -117,7 +125,7 @@ read at character creation and cannot be changed in an existing save at all. Whi
 [FEATURES §13.2](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#132-when-an-option-takes-effect--three-scopes); every option and
 its default is in [§13.1](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#131-what-each-option-does).
 
-The Psionic Adept is deliberately outside all eleven. Its skills, reputation, chip slots and skill
+The Psionic Adept is deliberately outside all twelve. Its skills, reputation, chip slots and skill
 points are what the genotype *is* rather than additions to a vanilla one, so there is no vanilla
 behaviour to restore and switching them off would leave a genotype with nothing in it.
 

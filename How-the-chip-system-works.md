@@ -31,13 +31,17 @@ change your mind in a corridor.
 Chip Interface is a body part like any other, and how many you get depends on your genotype rather
 than your affinity — see
 [FEATURES §3.1](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#31-body-slots-bodiesxml).
-The Psionic Adept gets the most, True Kin fewer, and everyone else the fewest. That gradient is the
-genotype's whole relationship with the system, and it is why the Adept can run a build out of chips
-where a mutant is making a single choice.
+**The Psionic Adept has four, a True Kin two, and a Mutated Human none.** That is the genotype's
+whole relationship with the system: the Adept runs an entire build out of chips, a True Kin makes one
+real choice alongside its cybernetics, and a mutant is outside the system because it does not need to
+be inside it — chips grant mutations to genotypes that cannot mutate, and a mutant can pick these
+same mutations at character creation.
 
-The slot is merged into the base humanoid anatomy, which means **every humanoid in the game has
-one**, not just you. Nothing currently puts chips into an NPC's slot, so today that is a door with
-nothing behind it — but it is a real door, and any future change or other mod that populated it
+The slot is merged into the base humanoid anatomy, which means **every humanoid NPC in the game has
+one**. That merge is also why the mutant used to have one: it shares that anatomy, and inherited the
+slot by accident rather than by design. No creature is ever generated carrying a chip, so today that
+is a door with nothing behind it — but it is a real door, and any future change or other mod that
+populated it
 would reach the entire world at once. Both halves are separately switchable:
 
 - **your own Chip Interface slots** — the player's
