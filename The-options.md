@@ -1,6 +1,6 @@
 # The options
 
-Fourteen options live in Qud's own options menu, under **Mods**. Each one explains itself at length in
+Seventeen options live in Qud's own options menu, under **Mods**. Each one explains itself at length in
 the menu — that help text is the authoritative description of what a single option does, and every
 default and scope is tabulated in
 [FEATURES §13.1](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#131-what-each-option-does).
@@ -43,6 +43,9 @@ exists — no warning, no error, it simply has no effect. Set these first:
 - True Kin Chip Interface slots
 - Chip Interface slots on other humanoids
 - home base building in Joppa
+- choose your gender at character creation
+- choose your pronouns at character creation
+- how your own random name sounds
 
 One is read **once per session** rather than once per character: *eased skill requirements*. Qud
 builds each power's requirement list when it first needs it and keeps it for as long as the game is
@@ -51,6 +54,13 @@ running, so this one takes a **restart** — not a new character, just a relaunc
 Everything else is **live**. Chip drops and skill point prices change what happens from that moment
 on, and the two level-up options apply from your next level, because those are rolled fresh each
 time rather than fixed at creation.
+
+The three chargen options are the strictest kind of read-once. *Choose your gender* and *choose
+your pronouns* decide whether those rows appear at all, so they are read while character creation is
+being drawn — switching either on halfway through a run does nothing until you start a new
+character. *How your own random name sounds* is read at the instant your name is rolled, which is
+the same moment; it has no effect on a character who already has a name, and none at all if you
+typed one in.
 
 The two naming options — *wider name pools* and *gendered name endings* — are live in a way worth
 spelling out: they change how the **next** person is named, and nobody you have already met is
@@ -94,6 +104,7 @@ intended pairing, and it is the default.
 | Joppa untouched | Turn off *home base building in Joppa* — before you start, and knowing you cannot undo it |
 | The mod exactly as version 2.2 shipped | Set the Mutated Human hit points option to the middle choice, which is what 2.2 actually shipped rather than what it documented |
 | No chip slots on anyone but you | Turn off *Chip Interface slots on other humanoids*. No creature is ever generated carrying a chip, so this is about what a future version or another mod could do rather than about anything happening now |
+| Vanilla's character creation | Turn off *choose your gender* and *choose your pronouns*. The rows disappear and the game rolls a gender for you from four, as it always has |
 | Vanilla's names back | Turn off *wider name pools* and *gendered name endings*. Either one alone is meaningful: the first restores vanilla's syllable pools while leaving names gendered, the second makes naming gender-blind while keeping the wider pools |
 
 ## Why the Psionic Adept is in none of this

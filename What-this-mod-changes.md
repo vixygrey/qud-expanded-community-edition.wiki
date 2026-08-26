@@ -145,9 +145,62 @@ sound.
 Both halves are separate options, both on by default, and switching either off restores vanilla
 exactly. [FEATURES §15](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#15-name-pools-namingxml).
 
+## You can say who your character is
+
+Qud has thirteen genders. It has a separate pronoun system on top of them, with neopronoun sets
+written out in full. It has grammar tables for every one — what a stranger calls you, what your
+sibling is, what your parent is. All of it is **switched off**, and has been for as long as the game
+has shipped it: character creation never offers the choice, so the game quietly rolls a gender for
+you from four options and moves on.
+
+Character creation now asks. Two rows, between **Name** and **Pet**:
+
+**Gender** offers thirteen. Vanilla's four — male, female, neuterperson, nonspecific — plus nine this
+mod makes reachable:
+
+| | |
+| --- | --- |
+| ey / em / eir | already written into the game, hidden behind one attribute |
+| xe / xem / xyr | shipped as pronouns, never offered as a gender |
+| ze / zir / zir | the same |
+| sie / hir / hir | the same |
+| fae / faer / faer | new |
+| e / em / eir | new (Spivak — one letter from ey/em, and a distinct set) |
+| ve / ver / vis | new |
+| per / per / pers | new |
+| ne / nem / nir | new |
+
+**Pronoun Set** offers fourteen, and defaults to *from gender*, which is what you want unless you
+want something else. Qud tracks the two separately, so you can take one gender's grammar and another
+set of pronouns.
+
+Every gender added here uses the game's own words for a person — `person`, `child`, `friend`,
+`sibling`, `parent` — because Qud had already written them for `ey/em` and there was no reason to
+invent different ones.
+
+**The hindren third gender is deliberately not on the list.** It is called *hartind*, its word for a
+child is *faun*, and it belongs to them rather than to everyone. Its pronouns are they/them, which
+the list already offers.
+
+Both rows are options and both are on by default. Turning them off hides the rows and the game picks
+for you again, as vanilla does. A character who already has a gender keeps it either way.
+
+## Your own name, if you leave it blank
+
+The naming changes above reach everyone in Qud except you. Your name is generated *before* your
+character exists — the game has nothing to look at when it picks one, not your gender, not your
+genotype — so it comes from the same pool everyone's did before.
+
+There is now an option for what it draws from: **Masc** for the hard-stopped endings vanilla always
+used, **Femme** for the open ones, **Neutral** for an even mix, or **Random**, which splits evenly
+between all three and is what you get if you never touch it.
+
+It changes nothing about anyone else in the world, and it does nothing at all if you type a name in —
+which remains the surest way to get the one you want.
+
 ## You can turn nearly all of it off
 
-Fourteen options sit in Qud's own options menu under **Mods**. If you want the weapons and armour but
+Seventeen options sit in Qud's own options menu under **Mods**. If you want the weapons and armour but
 not the chip economy, or vanilla's skill requirements back, or Joppa left alone, you can have that.
 
 **When a change takes effect is the part people get caught by**, and it comes in three kinds. Some
@@ -156,7 +209,7 @@ read at character creation and cannot be changed in an existing save at all. Whi
 [FEATURES §13.2](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#132-when-an-option-takes-effect--three-scopes); every option and
 its default is in [§13.1](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#131-what-each-option-does).
 
-The Psionic Adept is deliberately outside all fourteen. Its skills, reputation, chip slots and skill
+The Psionic Adept is deliberately outside all seventeen. Its skills, reputation, chip slots and skill
 points are what the genotype *is* rather than additions to a vanilla one, so there is no vanilla
 behaviour to restore and switching them off would leave a genotype with nothing in it.
 
