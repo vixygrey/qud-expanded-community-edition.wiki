@@ -45,7 +45,6 @@ exists — no warning, no error, it simply has no effect. Set these first:
 - home base building in Joppa
 - choose your gender at character creation
 - choose your pronouns at character creation
-- how your own random name sounds
 
 One is read **once per session** rather than once per character: *eased skill requirements*. Qud
 builds each power's requirement list when it first needs it and keeps it for as long as the game is
@@ -55,12 +54,15 @@ Everything else is **live**. Chip drops and skill point prices change what happe
 on, and the two level-up options apply from your next level, because those are rolled fresh each
 time rather than fixed at creation.
 
-The three chargen options are the strictest kind of read-once. *Choose your gender* and *choose
-your pronouns* decide whether those rows appear at all, so they are read while character creation is
-being drawn — switching either on halfway through a run does nothing until you start a new
-character. *How your own random name sounds* is read at the instant your name is rolled, which is
-the same moment; it has no effect on a character who already has a name, and none at all if you
-typed one in.
+**Two of the character-creation options are the strictest kind of read-once.** *Choose your gender*
+and *choose your pronouns* decide whether those rows appear at all, so they are read while character
+creation is being drawn — switching either on halfway through a run does nothing until you start a
+new character.
+
+*How your own random name sounds* is not one of them, despite living next to them. It applies every
+time the game rolls a name for you: re-rolling in character creation, and renaming yourself later.
+Change it mid-run and your next rename uses the new choice. It does nothing at all if you type a
+name in.
 
 The two naming options — *wider name pools* and *gendered name endings* — are live in a way worth
 spelling out: they change how the **next** person is named, and nobody you have already met is

@@ -185,17 +185,25 @@ the list already offers.
 Both rows are options and both are on by default. Turning them off hides the rows and the game picks
 for you again, as vanilla does. A character who already has a gender keeps it either way.
 
-## Your own name, if you leave it blank
+## How your own name sounds
 
-The naming changes above reach everyone in Qud except you. Your name is generated *before* your
-character exists — the game has nothing to look at when it picks one, not your gender, not your
-genotype — so it comes from the same pool everyone's did before.
+The naming changes above use the gender the game gave someone. That works for everyone in Qud except
+you, because your name is generated *before* your character exists — there is nothing to look at when
+it picks one.
 
-There is now an option for what it draws from: **Masc** for the hard-stopped endings vanilla always
-used, **Femme** for the open ones, **Neutral** for an even mix, or **Random**, which splits evenly
-between all three and is what you get if you never touch it.
+So there is an option for it instead: **Masc** for the hard-stopped endings vanilla has always used,
+**Femme** for the open, vowel-final ones, or **Random**, which splits evenly between those two and a
+mixed pool and is what you get if you never touch it.
 
-It changes nothing about anyone else in the world, and it does nothing at all if you type a name in —
+**Re-rolling in character creation follows it**, so you can keep pressing until you like what you
+see, and whichever name you were shown is the one you keep. Leave the Name row on `<random>` and it
+applies when you enter the world.
+
+**It follows you afterwards too.** Renaming yourself in game draws from the same pool rather than
+from whatever your gender would suggest — that was the point of making it a separate choice — and
+changing the option mid-run takes effect on your next rename.
+
+It changes nothing about anyone else in the world, and it does nothing at all if you type a name in,
 which remains the surest way to get the one you want.
 
 ## You can turn nearly all of it off
