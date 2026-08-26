@@ -1,6 +1,6 @@
 # The options
 
-Twelve options live in Qud's own options menu, under **Mods**. Each one explains itself at length in
+Fourteen options live in Qud's own options menu, under **Mods**. Each one explains itself at length in
 the menu — that help text is the authoritative description of what a single option does, and every
 default and scope is tabulated in
 [FEATURES §13.1](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#131-what-each-option-does).
@@ -52,6 +52,12 @@ Everything else is **live**. Chip drops and skill point prices change what happe
 on, and the two level-up options apply from your next level, because those are rolled fresh each
 time rather than fixed at creation.
 
+The two naming options — *wider name pools* and *gendered name endings* — are live in a way worth
+spelling out: they change how the **next** person is named, and nobody you have already met is
+renamed. A name is written onto a character when they are first generated and stays there, so a
+village you have already walked into keeps the names it had. Switch them off and the villages you
+find afterwards are named exactly as vanilla names them.
+
 Which is which, and the mechanism behind each, is in
 [FEATURES §13.2](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#132-when-an-option-takes-effect--three-scopes).
 
@@ -88,6 +94,7 @@ intended pairing, and it is the default.
 | Joppa untouched | Turn off *home base building in Joppa* — before you start, and knowing you cannot undo it |
 | The mod exactly as version 2.2 shipped | Set the Mutated Human hit points option to the middle choice, which is what 2.2 actually shipped rather than what it documented |
 | No chip slots on anyone but you | Turn off *Chip Interface slots on other humanoids*. No creature is ever generated carrying a chip, so this is about what a future version or another mod could do rather than about anything happening now |
+| Vanilla's names back | Turn off *wider name pools* and *gendered name endings*. Either one alone is meaningful: the first restores vanilla's syllable pools while leaving names gendered, the second makes naming gender-blind while keeping the wider pools |
 
 ## Why the Psionic Adept is in none of this
 

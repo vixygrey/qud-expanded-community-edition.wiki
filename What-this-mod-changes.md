@@ -114,9 +114,40 @@ The shells are craftable and the arrows are not, which is not an oversight — T
 artifact skill, and a cartridge is recovered technology in a way a fletched stick is not. Vanilla
 draws the same line. [FEATURES §6.7](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#67-ammo--arrows-shells-and-one-slug-live-bullets-cut).
 
+## The people you meet stopped sounding alike
+
+Qud names most of the humans it generates from a pool of syllables, and the pool is small — 29
+openings and 24 endings. That is about 93,500 whole names, so it is almost never the *name* you
+notice repeating. It is the syllable: there is a coin-flip chance of meeting a second person whose
+name opens the same way inside seven introductions.
+
+So the openings and endings are wider now — 68 and 36 — and the middle syllables are left nearly
+alone, because the middle is not where you notice it. A repeated opening now takes eleven
+introductions to become likely rather than seven.
+
+The second half of this is one I did not expect to find. **Qud already rolls a gender for almost
+everyone it generates** — 117 of the 126 human blueprints are a male-or-female coin flip — and then
+ignores it completely when naming them. Vanilla's endings are 23 hard stops out of 24, so every
+villager ends up sounding the same way regardless of who they are.
+
+Names now follow the gender the game had already given someone. Women draw mostly from open,
+vowel-final endings; the genders that are neither draw from an even mix. It is a lean rather than a
+rule — about one name in five still takes a hard ending, so a name never states someone's gender
+outright.
+
+**What this does not touch**, which is most of the game: anyone written by hand keeps their name, so
+Mehmet, Argyve and Barathrum are exactly as they were. Snapjaws, robots, animals, plants, Templars
+and Mechanimists all have their own syllable pools and never touched this one. Village and site
+names come from a separate pool again. And your own character's random name is generated before the
+game knows anything about you, so it is unaffected either way — type one in if you want a particular
+sound.
+
+Both halves are separate options, both on by default, and switching either off restores vanilla
+exactly. [FEATURES §15](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#15-name-pools-namingxml).
+
 ## You can turn nearly all of it off
 
-Twelve options sit in Qud's own options menu under **Mods**. If you want the weapons and armour but
+Fourteen options sit in Qud's own options menu under **Mods**. If you want the weapons and armour but
 not the chip economy, or vanilla's skill requirements back, or Joppa left alone, you can have that.
 
 **When a change takes effect is the part people get caught by**, and it comes in three kinds. Some
@@ -125,7 +156,7 @@ read at character creation and cannot be changed in an existing save at all. Whi
 [FEATURES §13.2](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#132-when-an-option-takes-effect--three-scopes); every option and
 its default is in [§13.1](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#131-what-each-option-does).
 
-The Psionic Adept is deliberately outside all twelve. Its skills, reputation, chip slots and skill
+The Psionic Adept is deliberately outside all fourteen. Its skills, reputation, chip slots and skill
 points are what the genotype *is* rather than additions to a vanilla one, so there is no vanilla
 behaviour to restore and switching them off would leave a genotype with nothing in it.
 
