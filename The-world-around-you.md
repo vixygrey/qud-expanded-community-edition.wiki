@@ -26,8 +26,9 @@ Six harvestable plants, one each for the mountains, the saltmarsh, the banana gr
 desert canyons and the jungle — each with a yield and a preserved cooking ingredient, using effects
 Qud already has, so nothing new has to be learned to make them worth picking.
 
-Ruins got two decorative ones as well: **slabmoss** on the floor and **pallvine** against the walls.
-They do nothing. That is the point — they are the first thing in this fork that exists purely so a
+Ruins got two decorative ones as well: **slabmoss** on the floor and **pallvine** against the walls,
+and caves got **bruisemoss**, which is magenta because a cave already grows things in every other
+colour. They do nothing. That is the point — they are the first thing in this fork that exists purely so a
 ruin looks like somewhere that has been standing a long time.
 
 ### Everyday things stopped being identical
@@ -61,7 +62,7 @@ with.
 ### Data disks match where you found them
 
 A recipe disk now follows the table it came from. An early merchant leans early-tier; a top-tier
-recipe out of a Joppa stall is one disk in seventy rather than one in eight.
+recipe out of a Joppa stall is roughly one disk in seventy rather than one in eight.
 
 ## Small comforts
 
