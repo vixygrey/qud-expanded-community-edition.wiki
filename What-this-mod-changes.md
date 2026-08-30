@@ -208,7 +208,7 @@ which remains the surest way to get the one you want.
 
 ## You can turn nearly all of it off
 
-Twenty-four options sit in Qud's own options menu under **Mods**. If you want the weapons and armour but
+Twenty-one options sit in Qud's own options menu under **Mods**. If you want the weapons and armour but
 not the chip economy, or vanilla's skill requirements back, or Joppa left alone, you can have that.
 
 **When a change takes effect is the part people get caught by**, and it comes in three kinds. Some
@@ -217,7 +217,7 @@ read at character creation and cannot be changed in an existing save at all. Whi
 [FEATURES §13.2](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#132-when-an-option-takes-effect--three-scopes); every option and
 its default is in [§13.1](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#131-what-each-option-does).
 
-The Psionic Adept is deliberately outside all twenty-four. Its skills, reputation, chip slots and skill
+The Psionic Adept is deliberately outside all twenty-one. Its skills, reputation, chip slots and skill
 points are what the genotype *is* rather than additions to a vanilla one, so there is no vanilla
 behaviour to restore and switching them off would leave a genotype with nothing in it.
 

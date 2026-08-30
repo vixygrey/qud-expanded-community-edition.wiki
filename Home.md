@@ -44,7 +44,7 @@ figure:
 - **[The world around you](The-world-around-you)** — the flavour and quality-of-life changes: coloured
   animals, harvestable plants, gates that shut, caravans that shoot back, and the small frictions
   taken out of a run
-- **[The options](The-options)** — which of the twenty-four to set, which to set *before* you roll, and
+- **[The options](The-options)** — which of the twenty-one to set, which to set *before* you roll, and
   the one you cannot take back
 - **[Common questions](Common-questions)** — saves, compatibility, options that seem not to work,
   and why that villager has a chip slot
