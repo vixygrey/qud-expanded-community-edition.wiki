@@ -13,11 +13,19 @@
 - [How the chip system works](How-the-chip-system-works)
 - [Building with chips](Building-with-chips)
 
+**Your character**
+
+- [Mutations](Mutations)
+
 **Gear**
 
 - [Weapons](Weapons)
 - [Armour](Armour)
 - [Effect ammunition](Effect-ammunition)
+
+**The world**
+
+- [The world around you](The-world-around-you)
 
 **Your run**
 

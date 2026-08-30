@@ -1,6 +1,6 @@
 # The options
 
-Seventeen options live in Qud's own options menu, under **Mods**. Each one explains itself at length in
+Twenty-four options live in Qud's own options menu, under **Mods**. Each one explains itself at length in
 the menu — that help text is the authoritative description of what a single option does, and every
 default and scope is tabulated in
 [FEATURES §13.1](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#131-what-each-option-does).

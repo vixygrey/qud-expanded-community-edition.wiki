@@ -39,7 +39,12 @@ figure:
 
 **Your run**
 
-- **[The options](The-options)** — which of the seventeen to set, which to set *before* you roll, and
+- **[Mutations](Mutations)** — the three physical mutations this fork adds, what each is actually for,
+  and which one is Qud's own work rather than mine
+- **[The world around you](The-world-around-you)** — the flavour and quality-of-life changes: coloured
+  animals, harvestable plants, gates that shut, caravans that shoot back, and the small frictions
+  taken out of a run
+- **[The options](The-options)** — which of the twenty-four to set, which to set *before* you roll, and
   the one you cannot take back
 - **[Common questions](Common-questions)** — saves, compatibility, options that seem not to work,
   and why that villager has a chip slot
@@ -50,10 +55,13 @@ you cannot revisit later.
 
 ### Not here yet
 
-Every system in the mod now has a page. The skill retunes are the one thing still covered only as a
-section of **What this mod changes** rather than in their own right — and until that changes, the
+Two things are still covered only as sections of larger pages rather than in their own right, and
+until that changes the
 [feature reference](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md)
-documents them in more detail than a wiki page would.
+documents them in more detail than a wiki page would:
+
+- **the skill retunes**, in **What this mod changes**
+- **the small quality-of-life changes**, in the second half of **The world around you**
 
 If you want to write one, please do. I would rather have your page than a gap.
 
