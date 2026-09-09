@@ -54,7 +54,7 @@ holds a bed, storage, an oven and a few furnishings, but the real content is **a
 cybernetics rack, in Joppa, from turn one.** For a True Kin with doubled licence points, or an Adept,
 that removes a long early journey from the start of every run.
 
-[FEATURES §8](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#8-world-changes--joppa-jopparpm).
+[FEATURES §8](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#8-world-changes-joppa-jopparpm).
 
 ## Systems that are off until you ask
 

@@ -135,5 +135,5 @@ for, and build well out of what you are handed.
 - [Genotypes](Genotypes) for how many slots you will actually have
 - [FEATURES §3.3](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#33-the-12-affinity-families)
   for every family, with the mutation levels each grade grants
-- [FEATURES Appendix B](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#appendix-b--every-psionic-chip)
+- [FEATURES Appendix B](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#appendix-b-every-psionic-chip)
   for every chip in the mod

@@ -97,7 +97,7 @@ named, and nobody you have already met is renamed. A village you have already wa
 names it had.
 
 Which is which, and the mechanism behind each, is in
-[FEATURES §13.2](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#132-when-an-option-takes-effect--three-scopes).
+[FEATURES §13.2](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#132-when-an-option-takes-effect-three-scopes).
 
 ## One of them is a one-way door
 
@@ -152,7 +152,7 @@ start with their affinity's chips, because a subtype with no chips is a subtype 
 ## Where the detail is
 
 - [FEATURES §13.1](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#131-what-each-option-does) for every option, its type, its default and what it governs
-- [FEATURES §13.2](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#132-when-an-option-takes-effect--three-scopes) for the three scopes and why each option falls where it does
+- [FEATURES §13.2](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#132-when-an-option-takes-effect-three-scopes) for the three scopes and why each option falls where it does
 - [Before your first run](Before-your-first-run) for the short version
 - The in-game help text, which is longer than any summary here and written to be read at the moment
   you are deciding

@@ -8,7 +8,7 @@ This page is about how that system behaves and what it asks of a build. Every fi
 tiers, mutation levels, prices and drop rates, is in the repository's feature reference:
 
 - [FEATURES §3, the Chip Interface and psionic chips](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#3-the-chip-interface--psionic-chips)
-- [FEATURES Appendix B, every psionic chip](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#appendix-b--every-psionic-chip)
+- [FEATURES Appendix B, every psionic chip](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#appendix-b-every-psionic-chip)
 
 ## What a chip actually is
 
@@ -157,5 +157,5 @@ are not for you. The slot options are separate and are decided at character crea
 - [Choosing an affinity](Choosing-an-affinity) for which of the eighteen Psionic Adept affinities to
   take
 - [Genotypes](Genotypes) for who gets how many slots
-- [FEATURES Appendix B](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#appendix-b--every-psionic-chip)
+- [FEATURES Appendix B](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#appendix-b-every-psionic-chip)
   for every chip in the mod, with its family, grade and mutation level

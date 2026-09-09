@@ -60,7 +60,7 @@ eight around it.
 This is for anyone tired of walking over the same tile three times to find what is under it. It is a
 second look, taken automatically, at the moment you arrive.
 
-[FEATURES §46](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#46-wary--a-second-look-vixy_tacticswary).
+[FEATURES §46](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#46-wary-a-second-look-vixy_tacticswary).
 
 ### Take the Measure, in Customs and Folklore
 

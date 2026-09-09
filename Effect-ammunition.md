@@ -3,7 +3,7 @@
 This mod ships ammunition that does something beyond damage: arrows for bows, shells for shotguns,
 and one slug for firearms. This page is a field guide, covering what each round is for and when to
 reach for it. The design reasoning behind every one of them, and every figure, is in
-[FEATURES §6.7](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#67-ammo--arrows-shells-and-one-slug-live-bullets-cut),
+[FEATURES §6.7](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#67-ammo-arrows-shells-and-one-slug-live-bullets-cut),
 which is unusually worth reading if you like knowing why things are the way they are.
 
 Mura wrote most of this years ago and had to disable all of it when a Qud change broke the effects
@@ -125,7 +125,7 @@ is spent.
 
 ## Where the detail is
 
-- [FEATURES §6.7](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#67-ammo--arrows-shells-and-one-slug-live-bullets-cut) for
+- [FEATURES §6.7](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#67-ammo-arrows-shells-and-one-slug-live-bullets-cut) for
   every round and every figure, why six arrows and shells were cut, and why the effects were dead in
   the first place
 - [Weapons](Weapons) for what you are firing them from

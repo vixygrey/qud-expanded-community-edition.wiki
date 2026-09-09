@@ -77,7 +77,7 @@ artifact.
 
 ## The nine Lore Seekers
 
-[FEATURES §2.1](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#21-full-psionic--the-lore-seekers-of-the-grand-library)
+[FEATURES §2.1](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#21-full-psionic-the-lore-seekers-of-the-grand-library)
 has the stat spreads, resistances and skill lists in full.
 
 **Force, Watchers of the World.** The pure scholar. It leans hardest of all into Intelligence and
@@ -122,7 +122,7 @@ than it looks like it is doing.
 
 ## The nine Guardians
 
-[FEATURES §2.2](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#22-half-psionic--the-immovable-wall-of-the-yttria)
+[FEATURES §2.2](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#22-half-psionic-the-immovable-wall-of-the-yttria)
 has the full detail, and
 [§7.1](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#71-starting-gear-18-new-tables)
 has every opening kit.
@@ -191,6 +191,6 @@ so treat them as starting points rather than settled advice.
 - [How the chip system works](How-the-chip-system-works) for the system your affinity feeds into
 - [Building with chips](Building-with-chips) for what to put in the slots afterwards
 - [Genotypes](Genotypes) for what the Adept gets that the other two do not
-- [FEATURES §2.1](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#21-full-psionic--the-lore-seekers-of-the-grand-library) for the Lore Seekers
-- [FEATURES §2.2](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#22-half-psionic--the-immovable-wall-of-the-yttria) for the Guardians
+- [FEATURES §2.1](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#21-full-psionic-the-lore-seekers-of-the-grand-library) for the Lore Seekers
+- [FEATURES §2.2](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#22-half-psionic-the-immovable-wall-of-the-yttria) for the Guardians
 - [FEATURES §7.1](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#71-starting-gear-18-new-tables) for every starting kit

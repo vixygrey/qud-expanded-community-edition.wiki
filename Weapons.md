@@ -112,7 +112,7 @@ Weapons wear out now, at a rate you can set or switch off. See
 - [FEATURES §6.2](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#62-melee-weapons) for every family and every tier, with damage,
   penetration, weight and price
 - [FEATURES §9](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#9-economy--value-curve) for the value curve and where it is bent
-- [FEATURES Appendix A](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#appendix-a--every-merged-vanilla-melee-weapon) for every
+- [FEATURES Appendix A](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#appendix-a-every-merged-vanilla-melee-weapon) for every
   vanilla weapon this mod retunes
 - [Armour](Armour) for the other half of the hand-slot decision
 - [Effect ammunition](Effect-ammunition) if you would rather shoot things
