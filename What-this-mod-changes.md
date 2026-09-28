@@ -78,15 +78,15 @@ run. See [The world around you](The-world-around-you) and [Food and foraging](Fo
 
 ## You can turn nearly all of it off
 
-Thirty-five options sit in Qud's own options menu under **Mods**. If you want the weapons and armour
+Thirty-eight options sit in Qud's own options menu under **Mods**. If you want the weapons and armour
 but not the chip economy, or vanilla's skill requirements back, or Joppa left alone, you can have
 that.
 
 **When a change takes effect is the part people get caught by.** Some apply immediately, some need a
-restart, and some are read at character creation and cannot be changed in an existing save at all.
+restart, some are read at character creation, and two must be set before creating a world.
 [The options](The-options) covers which is which, and the one you cannot undo.
 
-The Psionic Adept is deliberately outside all thirty-five, for reasons on that page.
+The Psionic Adept is deliberately outside all thirty-eight, for reasons on that page.
 
 ## Where to go next
 

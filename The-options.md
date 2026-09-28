@@ -1,6 +1,6 @@
 # The options
 
-Thirty-five options live in Qud's own options menu, under **Mods**. Each one explains itself at
+Thirty-eight options live in Qud's own options menu, under **Mods**. Each one explains itself at
 length in the menu, and that help text is the authoritative description of what a single option
 does. Every default and scope is tabulated in
 [FEATURES §13.1](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#131-what-each-option-does).
@@ -77,6 +77,10 @@ exists. No warning, no error, it simply has no effect. Set these first:
 - choose your gender at character creation
 - choose your pronouns at character creation
 
+**Two must be set before starting a world:** *sultans carry the consequences of history* and
+*sultans leave relics where history happened*. Both run during world generation. An existing world
+keeps the history and relic placement it was created with.
+
 **Three are read once per session** rather than once per character, so they need a **restart** and
 not a new character: *eased skill requirements*, *plainer relic names* and *the Six Day Stilt is more
 of a market*. Qud builds each of those things when it first needs them and keeps what it built.
@@ -97,7 +101,7 @@ named, and nobody you have already met is renamed. A village you have already wa
 names it had.
 
 Which is which, and the mechanism behind each, is in
-[FEATURES §13.2](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#132-when-an-option-takes-effect-three-scopes).
+[FEATURES §13.2](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#132-when-an-option-takes-effect-four-scopes).
 
 ## One of them is a one-way door
 
@@ -152,7 +156,7 @@ start with their affinity's chips, because a subtype with no chips is a subtype 
 ## Where the detail is
 
 - [FEATURES §13.1](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#131-what-each-option-does) for every option, its type, its default and what it governs
-- [FEATURES §13.2](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#132-when-an-option-takes-effect-three-scopes) for the three scopes and why each option falls where it does
+- [FEATURES §13.2](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#132-when-an-option-takes-effect-four-scopes) for the four scopes and why each option falls where it does
 - [Before your first run](Before-your-first-run) for the short version
 - The in-game help text, which is longer than any summary here and written to be read at the moment
   you are deciding

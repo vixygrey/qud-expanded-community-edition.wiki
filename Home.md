@@ -78,7 +78,7 @@ figure:
 
 ### Reference
 
-- **[The options](The-options)**, which of the thirty-five to set, which to set *before* you roll,
+- **[The options](The-options)**, which of the thirty-eight to set, which to set *before* you roll,
   which two can get you killed, and the one you cannot take back
 - **[Common questions](Common-questions)**, saves, compatibility, options that seem not to work, and
   why that villager has a chip slot

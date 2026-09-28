@@ -23,8 +23,8 @@ fine to run alongside. The full reasoning and how it was checked is in the
 
 ## Decide what you want switched on
 
-Thirty-five options sit in Qud's own options menu under **Mods**. Most of them are on, and those are
-the mod as it has always been. A handful are **off** by default, and those are the ones that add
+Thirty-eight options sit in Qud's own options menu under **Mods**. Most of them are on, and those
+are the mod as it has always been. A handful are **off** by default, and those are the ones that add
 something Caves of Qud does not do at all:
 
 - [Sleep and tiredness](Sleep-and-tiredness), the only genuinely new survival system here
@@ -35,9 +35,9 @@ something Caves of Qud does not do at all:
 - Weapon wear, in [Keeping your gear working](Keeping-your-gear-working)
 - The experience curve, and the [Six Day Stilt market](Trade-and-merchants)
 
-**Nothing forces you to decide now.** Most can be changed at any time. But a few are read once, at
-character creation, and cannot be changed in a save afterwards, so those are worth a look before you
-roll rather than after.
+**Nothing forces you to decide now.** Most can be changed at any time. But a few are read once at
+character creation, and two more during world generation, so those are worth a look before you roll
+or start a world rather than after.
 
 Which is which is on [The options](The-options).
 
