@@ -133,7 +133,7 @@ default.
 | The mod as it has always been | Nothing |
 | A harder run | Turn on wounds, fatigue and graded burden. Those three are the difficulty layer, and none of them adds an enemy |
 | A world that reacts to you | Turn on the three water-ritual options and the four on [Reputation and its consequences](Reputation-and-its-consequences). Mind the Classic warning above |
-| The weapons, armour and genotypes, without the chip economy | Turn off *psionic chips in loot*. Chips cannot be tinkered, so this closes the supply completely. On a True Kin, *True Kin Chip Interface slots* removes the slots as well |
+| The weapons, armour and genotypes, without new random chip supply | Turn off *psionic chips in loot*. Artifact loot changes immediately; future eligible ruins stop receiving caskets. Existing loot and direct Adept starting gear stay. On a True Kin, *True Kin Chip Interface slots* removes the slots as well |
 | Vanilla's character power, with the mod's content | Turn off *extra skill points*, *extra starting skills*, *retuned skill point costs* and *eased skill requirements*, and set the mutation point and hit point options to vanilla's values. Note that *eased skill requirements* covers the Axe, Cudgel, Long Blade and Multiweapon powers only; Tinkering's requirements are vanilla's either way |
 | Joppa untouched | Turn off *home base building in Joppa*, before you start, knowing you cannot undo it |
 | No chip slots on anyone but you | Turn off *Chip Interface slots on other humanoids*. No creature is ever generated carrying a chip, so this is about what another mod or a later version could do |

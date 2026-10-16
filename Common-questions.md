@@ -61,9 +61,10 @@ turn the game into a different game has to be asked for. See [The options](The-o
 
 ### Can I keep the gear and skip the psionic stuff?
 
-Yes, entirely. Turn off *psionic chips in loot* and no chip will appear anywhere. None can be
-tinkered, so that closes the supply completely rather than leaving a back door. If you play a True
-Kin and would rather not carry the slots at all, *True Kin Chip Interface slots* removes those too.
+Turn off *psionic chips in loot* to stop new random supply. Existing chips and caskets stay, and
+the Psionic Adept keeps its direct starting kit. Re-enabling the option does not refill old ruins.
+Chips cannot be tinkered. If you play a True Kin and would rather not carry the slots at all,
+*True Kin Chip Interface slots* removes those too. See [How the chip system works](How-the-chip-system-works).
 
 ## Chips
 

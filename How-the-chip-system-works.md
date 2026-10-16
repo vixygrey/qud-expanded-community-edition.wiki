@@ -124,32 +124,37 @@ further along.
 
 ## Where chips come from
 
-**They drop, and that is the only way in.** No chip anywhere carries a tinkering recipe, and that is
-deliberate rather than an oversight: it is what lets the *psionic chips in loot* option close the
-supply completely. If tinkering were a route, switching the option off would leave a back door open
-and the setting would be a half measure.
+**Explore for surviving knowledge, rather than shopping for a finished build.** Chips cannot be
+tinkered. In qualifying procedural ruins and historical-site dungeon floors, sealed mnemonic
+caskets preserve chips that can change what you choose to wear. A casket is ordinary lootable
+storage, not a recipe, a service or a repeatable reward.
 
-Chips enter the world through the artifact tables, with higher tiers unlocking better grades. The
-rates are in
+The older sources remain: special artifact contents in chests and loose artifact loot in random
+encounters. Some vanilla True Kin castes can also roll a chip in their starting equipment.
+Higher loot tiers unlock better grades, but neither a particular mutation nor a useful replacement
+is guaranteed. The exact eligible locations, grade boundaries, probabilities and within-family
+weights are in
 [FEATURES §3.4](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#34-chip-drop-rates).
-Within a family every chip is equally likely and the chipset is the rarer result.
 
 A Psionic Adept also starts with chips, but only the first of their affinity's family plus a couple
 of neutral ones. The opening kit is meant to introduce your affinity rather than sample the whole
 catalogue. Every starting kit is listed in
 [FEATURES §7.1](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#71-starting-gear-18-new-tables).
 
-One consequence worth planning around: because chips are drop-only, **you cannot go and get the one
-you want.** You build out of what the world hands you, and the reconfigurability above is what makes
-that bearable. A chip you cannot use yet is not wasted, it is inventory.
+One consequence worth planning around: **you cannot choose the mutation a cache will contain.**
+You can choose to search old ruins, but you still build out of what the world hands you. The
+reconfigurability above makes that bearable. A chip you cannot use yet is not wasted, it is inventory.
 
 ## Turning it off
 
-The whole economy is one checkbox. *Psionic chips in loot* takes chips out of the drop tables and,
-since nothing can build them, out of the game. It applies immediately rather than needing a new
-character, because population tables stay live after load, so you can switch it mid-run if the chips
-are not for you. The slot options are separate and are decided at character creation. See
-[The options](The-options).
+*Psionic chips in loot* stops new random chip supply. The artifact tables change immediately;
+mnemonic caskets follow the setting when an eligible zone is generated. Switching it back on does
+not refill old ruins. Existing caskets and chips stay, and direct Psionic Adept starting gear is
+unaffected. None of this creates a crafting route.
+
+The slot options are separate and are decided at character creation. See
+[The options](The-options) and
+[FEATURES §1.4](https://github.com/vixygrey/qud-expanded-community-edition/blob/main/docs/FEATURES.md#14-psionic-adept-new).
 
 ## Where to go next
 
